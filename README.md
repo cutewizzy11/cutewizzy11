@@ -2,7 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/46930375?v=4" width="110" alt="cutewizzy11" />
 
-## Hi, I'm Paul 🟢
+## Hi, I'm Paul ✨
 
 I strive to be the best.
 
@@ -29,12 +29,16 @@ I strive to be the best.
 
 ---
 
-#### Featured projects
+<div align="center">
 
-| Project | Stack | About |
-| --- | --- | --- |
-| [**defensive-python-labs**](https://github.com/cutewizzy11/defensive-python-labs) | `Python` | Educational Python labs and utilities for ~defensive cybersecurity~. |
-| [**good_first_issue_api**](https://github.com/DeTuksa/good_first_issue_api) | `TypeScript` | An API that scrapes GitHub for repositories with good first issues in specific languages or topics. |
-| [**ContactManagerApp**](https://github.com/cutewizzy11/ContactManagerApp) | `C#` | No description yet. |
-| [**ExpenseTrackerApp**](https://github.com/cutewizzy11/ExpenseTrackerApp) | `C#` | No description yet. |
-| [**BenchCoin**](https://github.com/cutewizzy11/BenchCoin) | `Python` | A prime-number-based cryptocurrency blockchain. |
+#### GitHub stats
+
+![Followers](https://img.shields.io/github/followers/cutewizzy11?style=flat-square&logo=github&label=Followers)
+
+![Streak stats](https://streak-stats.demolab.com?user=cutewizzy11&theme=radical&hide_border=true)
+
+**676 contributions in the last year**
+
+![cutewizzy11's contribution graph](https://ghchart.rshah.org/ec4899/cutewizzy11)
+
+</div>
