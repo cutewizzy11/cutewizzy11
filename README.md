@@ -11,12 +11,18 @@ Based in Nigeria
 
 #### Featured projects
 
-- **[ml-recipes-py](https://github.com/cutewizzy11/ml-recipes-py)** `Python` — Curated, well-documented **machine learning recipes** in Python.  Each recipe is a small, focused example (script or notebook) that shows one idea clearly, with simple, readable code.
 - **[defensive-python-labs](https://github.com/cutewizzy11/defensive-python-labs)** `Python` — Educational Python labs and utilities for ~defensive cybersecurity~.
-- **[telnora-soc-platform](https://github.com/cutewizzy11/telnora-soc-platform)** `Python` — Self-hostable Security Operations Center platform for alert triage, incident case management, and threat-intel correlation.
-- **[AfriHomes](https://github.com/cutewizzy11/AfriHomes)** `C++` — A cross-platform real-estate tech app
+- **[good_first_issue_api](https://github.com/DeTuksa/good_first_issue_api)** `TypeScript` — An API that scrapes GitHub for repositories with good first issues in specific languages or topics.
+- **[Paul](https://github.com/cutewizzy11/Paul)** — No description yet.
+- **[ContactManagerApp](https://github.com/cutewizzy11/ContactManagerApp)** `C#` — No description yet.
+- **[ExpenseTrackerApp](https://github.com/cutewizzy11/ExpenseTrackerApp)** `C#` — No description yet.
+- **[BenchCoin](https://github.com/cutewizzy11/BenchCoin)** `Python` — A prime-number-based cryptocurrency blockchain.
 
 #### GitHub stats
 
 ![Followers](https://img.shields.io/github/followers/cutewizzy11?style=flat-square&logo=github&label=Followers)
 ![Streak stats](https://streak-stats.demolab.com?user=cutewizzy11&theme=dracula&hide_border=true)
+
+**673 contributions in the last year**
+
+![cutewizzy11's contribution graph](https://ghchart.rshah.org/bd93f9/cutewizzy11)
