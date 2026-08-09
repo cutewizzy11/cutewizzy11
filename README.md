@@ -23,6 +23,6 @@ Based in Nigeria
 ![Followers](https://img.shields.io/github/followers/cutewizzy11?style=flat-square&logo=github&label=Followers)
 ![Streak stats](https://streak-stats.demolab.com?user=cutewizzy11&theme=dracula&hide_border=true)
 
-**673 contributions in the last year**
+**674 contributions in the last year**
 
 ![cutewizzy11's contribution graph](https://ghchart.rshah.org/bd93f9/cutewizzy11)
