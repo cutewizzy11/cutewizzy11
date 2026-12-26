@@ -1,44 +1,33 @@
-<div align="center">
+# Paul Anyebe
 
-<img src="https://avatars.githubusercontent.com/u/46930375?v=4" width="110" alt="cutewizzy11" />
+**Cybersecurity engineer and full-stack developer in Nigeria, building at [Telnora Technologies](https://github.com/Telnora-Technologies).**
 
-## Hi, I'm Paul ✨
+[Portfolio](https://lookmeup.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/paul-anyebe-web-designer)
 
-I strive to be the best.
+## Security
 
-</div>
+**[ModelGate](https://github.com/cutewizzy11/ModelGate)** · Python
+Scans pickle-based ML model files for risky imports without ever unpickling them, and loads them through an allow-list. Standard library only.
 
----
+**[Telnora SOC Platform](https://github.com/cutewizzy11/telnora-soc-platform)** · Python, FastAPI, React
+Self-hostable alert triage, incident case management and threat-intel correlation, with MITRE ATT&CK tagging and role-based access.
 
-<div align="center">
+## Built for Africa
 
-📍 Nigeria  
-🔗 [https://cutewizzy11.github.io/portfolio/](https://cutewizzy11.github.io/portfolio/)
+**[AjoChain](https://github.com/cutewizzy11/ajochain)** · Rust, Soroban, Next.js · [testnet demo](https://ajochain-rho.vercel.app)
+Rotating savings circles (ajo, esusu, susu) where a smart contract holds the pot and pays it out, so no collector has to.
 
-</div>
+**[Teranga Dev](https://github.com/cutewizzy11/teranga-dev)** · TypeScript, Next.js, PostgreSQL
+A help network for African developers, with questions and answers translated between English and French.
 
----
+**[N-ATLAS Kit](https://github.com/cutewizzy11/telnora-natlas-kit)** · TypeScript, Python · early build
+SDKs and React components for N-ATLAS, Nigeria's open multilingual language model.
 
-<div align="center">
+## Accessibility
 
-#### Stack
+**[Within Reach](https://github.com/cutewizzy11/within-reach)** · Node.js · [live demo](https://within-reach-xi.vercel.app)
+A demo storefront for assistive products that works without JavaScript, with no runtime dependencies.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+## Stack
 
-</div>
-
----
-
-<div align="center">
-
-#### GitHub stats
-
-![Followers](https://img.shields.io/github/followers/cutewizzy11?style=flat-square&logo=github&label=Followers)
-
-![Streak stats](https://streak-stats.demolab.com?user=cutewizzy11&theme=radical&hide_border=true)
-
-**676 contributions in the last year**
-
-![cutewizzy11's contribution graph](https://ghchart.rshah.org/ec4899/cutewizzy11)
-
-</div>
+TypeScript · Python · Rust · JavaScript · C# · React · Next.js · FastAPI · PostgreSQL
