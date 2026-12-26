@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="36" viewBox="0 0 196 36">
+<rect x="0.5" y="0.5" width="195" height="35" rx="10" fill="#161833" stroke="#2a2c55"/>
+<g transform="translate(14 9)" fill="none" stroke="#8b7cf6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V2h9v15M12 8h3v9M1 17h16M6 5h3M6 9h3M6 13h3"/></g>
+<text x="40" y="23" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f4f4ff">Telnora Technologies</text>
+</svg>
