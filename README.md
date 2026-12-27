@@ -10,7 +10,7 @@
 
 I'm Paul, a developer in Nigeria building at **[Telnora Technologies](https://github.com/Telnora-Technologies)**. I work on security tooling and on products made for how people here actually live and work.
 
-## Featured
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-featured-dark.svg"><img src="assets/h-featured-light.svg" alt="Featured" width="420"></picture></h2>
 
 <table>
   <tr>
@@ -29,28 +29,16 @@ I'm Paul, a developer in Nigeria building at **[Telnora Technologies](https://gi
   </tr>
 </table>
 
-## More projects
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-more-dark.svg"><img src="assets/h-more-light.svg" alt="More projects" width="420"></picture></h2>
 
-<table>
-  <tr>
-    <td width="72" align="center"><img src="assets/logo-modelgate.svg" width="40" height="40" alt=""></td>
-    <td width="780"><b><a href="https://github.com/cutewizzy11/ModelGate">ModelGate</a></b><br>Scans pickle-based ML model files for risky imports without ever unpickling them.<br><sub>Python · standard library only</sub></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/logo-soc.svg" width="40" height="40" alt=""></td>
-    <td width="780"><b><a href="https://github.com/cutewizzy11/telnora-soc-platform">Telnora SOC Platform</a></b><br>Self-hostable alert triage, incident case management and threat-intel correlation.<br><sub>Python, FastAPI, React</sub></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/logo-teranga.svg" width="40" height="40" alt=""></td>
-    <td width="780"><b><a href="https://github.com/cutewizzy11/teranga-dev">Teranga Dev</a></b><br>A help network for African developers, translated between English and French.<br><sub>TypeScript, Next.js, PostgreSQL</sub></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/logo-natlas.svg" width="40" height="40" alt=""></td>
-    <td width="780"><b><a href="https://github.com/cutewizzy11/telnora-natlas-kit">N-ATLAS Kit</a></b><br>SDKs and React components for Nigeria's open multilingual language model.<br><sub>TypeScript, Python · early build</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/cutewizzy11/ModelGate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-modelgate-dark.svg"><img src="assets/card-modelgate-light.svg" alt="ModelGate: Scans pickle-based ML model files for risky imports without unpickling them. Python · standard library only" width="410"></picture></a>
+  <a href="https://github.com/cutewizzy11/telnora-soc-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-soc-dark.svg"><img src="assets/card-soc-light.svg" alt="Telnora SOC Platform: Self-hostable alert triage, incident cases and threat-intel correlation. Python · FastAPI · React" width="410"></picture></a>
+  <a href="https://github.com/cutewizzy11/teranga-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-teranga-dark.svg"><img src="assets/card-teranga-light.svg" alt="Teranga Dev: A help network for African developers, translated between English and French. TypeScript · Next.js · PostgreSQL" width="410"></picture></a>
+  <a href="https://github.com/cutewizzy11/telnora-natlas-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-natlas-dark.svg"><img src="assets/card-natlas-light.svg" alt="N-ATLAS Kit: SDKs and React components for Nigeria's open multilingual language model. TypeScript · Python · early build" width="410"></picture></a>
+</p>
 
-## Stack
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="Stack" width="420"></picture></h2>
 
 <table>
   <tr>

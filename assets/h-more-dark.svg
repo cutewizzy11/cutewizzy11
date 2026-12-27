@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="40" viewBox="0 0 420 40">
+<style>.d{animation:run 4s ease-in-out infinite alternate}@keyframes run{to{transform:translateX(124px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<polygon points="16.0,7.0 27.3,13.5 27.3,26.5 16.0,33.0 4.7,26.5 4.7,13.5" fill="#8b7cf6"/>
+<text x="40" y="28" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#8b7cf6">More projects</text>
+<rect x="240" y="19" width="180" height="2" rx="1" fill="#2a2c55"/>
+<rect class="d" x="240" y="18" width="56" height="4" rx="2" fill="#8b7cf6"/>
+</svg>

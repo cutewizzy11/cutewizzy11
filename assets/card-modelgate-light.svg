@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="352" viewBox="0 0 420 352">
+<style>.s1,.s2,.s3{animation:in 6s infinite both}.s2{animation-delay:.7s}.s3{animation-delay:1.4s}@keyframes in{0%{opacity:0}8%,75%{opacity:1}85%,100%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="419" height="339" rx="16" fill="#f5f4ff" stroke="#dcd9f7"/>
+<path d="M1 16Q1 1 16 1H404Q419 1 419 16V184H1Z" fill="#e7e4fd" opacity=".6"/>
+<g font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15" xml:space="preserve">
+<text x="28" y="46" fill="#55577a">$ scanning model.pkl</text>
+<text class="s1" x="28" y="76" fill="#16173a">  import collections     ok</text>
+<text class="s2" x="28" y="102" fill="#16173a">  import os.system    risky</text>
+<rect class="s3" x="28" y="118" width="128" height="26" rx="7" fill="#e5484d"/>
+<text class="s3" x="42" y="136" font-weight="700" fill="#fff">BLOCKED</text></g>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<text x="24" y="224" font-size="23" font-weight="700" fill="#16173a">ModelGate</text>
+<text x="24" y="258" font-size="15" fill="#55577a">Scans pickle-based ML model files for</text><text x="24" y="280" font-size="15" fill="#55577a">risky imports without unpickling them.</text>
+<text x="24" y="318" font-size="13" font-weight="600" fill="#6a55e8">Python · standard library only</text>
+</g></svg>
